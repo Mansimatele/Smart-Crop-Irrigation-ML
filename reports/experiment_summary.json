@@ -1,0 +1,104 @@
+{
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8234571691740866,
+      "precision_weighted": 0.7747048015975387,
+      "recall_weighted": 0.8234571691740866,
+      "f1_weighted": 0.7968308709993082
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9960085968682837,
+      "precision_weighted": 0.9959902125224485,
+      "recall_weighted": 0.9960085968682837,
+      "f1_weighted": 0.9959961374638034
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9917101627264354,
+      "precision_weighted": 0.9916423122890932,
+      "recall_weighted": 0.9917101627264354,
+      "f1_weighted": 0.9915394952441661
+    },
+    {
+      "model": "KNN",
+      "accuracy": 0.9465766042370279,
+      "precision_weighted": 0.9473102082072015,
+      "recall_weighted": 0.9465766042370279,
+      "f1_weighted": 0.9461223140338629
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9542523794903285,
+      "precision_weighted": 0.9527251986479711,
+      "recall_weighted": 0.9542523794903285,
+      "f1_weighted": 0.9526165699612301
+    }
+  ],
+  "tuned_model_metrics": {
+    "accuracy": 0.9950875038378876,
+    "precision_weighted": 0.9950520266486671,
+    "recall_weighted": 0.9950875038378876,
+    "f1_weighted": 0.995056611987765,
+    "cv_best_f1_weighted": 0.9923485922924596,
+    "best_params": {
+      "model__criterion": "entropy",
+      "model__max_depth": null,
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 2
+    }
+  },
+  "dataset": {
+    "target_column": "result",
+    "class_labels": {
+      "0": "No Irrigation",
+      "1": "Irrigation Required",
+      "2": "Other Condition"
+    },
+    "features": [
+      "crop ID",
+      "soil_type",
+      "Seedling Stage",
+      "MOI",
+      "temp",
+      "humidity"
+    ],
+    "categorical_features": [
+      "crop ID",
+      "soil_type",
+      "Seedling Stage"
+    ],
+    "numerical_features": [
+      "MOI",
+      "temp",
+      "humidity"
+    ],
+    "training_rows_after_deduplication": 16283,
+    "raw_rows": 16411,
+    "duplicates_removed": 128,
+    "missing_values_before_cleaning": {
+      "crop ID": 0,
+      "soil_type": 0,
+      "Seedling Stage": 0,
+      "MOI": 0,
+      "temp": 0,
+      "humidity": 0,
+      "result": 0
+    },
+    "metrics_holdout": {
+      "accuracy": 0.9950875038378876,
+      "precision_weighted": 0.9950520266486671,
+      "recall_weighted": 0.9950875038378876,
+      "f1_weighted": 0.995056611987765,
+      "cv_best_f1_weighted": 0.9923485922924596,
+      "best_params": {
+        "model__criterion": "entropy",
+        "model__max_depth": null,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 2
+      }
+    },
+    "sklearn_version": "1.8.0"
+  }
+}
